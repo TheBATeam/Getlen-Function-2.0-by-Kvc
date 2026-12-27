@@ -1,10 +1,10 @@
 @Echo OFF
 
-Title GetInput - Demo - www.thebateam.org
+Title GetInput - Demo - https://batch-man.com
 Set "Path=%Path%;%cd%;%cd%\files"
 
 REM Created by Kvc, just to show the usge of new getlen fnction ver.2.0
-REM www.thebateam.org
+REM https://batch-man.com
 
 Setlocal
 Echo.
